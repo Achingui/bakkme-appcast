@@ -5,6 +5,29 @@
     <description>BakkMe App Updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.59</title>
+      <description>
+        <![CDATA[
+          <h3>What's New in Version 1.0.59</h3>
+          <ul>
+            <li>💛 <strong>More than a heart:</strong> press and hold to react, with Support, Courage, Prayer and Bravo on fundraisers. Reactions open right next to your thumb</li>
+            <li>🎬 Save or share a Spark or Story as a video signed with BakkMe and your @name. Sparks can now be up to 3 minutes</li>
+            <li>📱 Phone sign-up is more reliable, and you can resend the code right away if it doesn't arrive</li>
+            <li>👥 Join public groups instantly, with no waiting for approval</li>
+            <li>🛠️ Sharper text-on-background posts, cleaner links, one-tap close on home announcements, and your latest messages kept when restoring chats</li>
+          </ul>
+        ]]>
+      </description>
+      <pubDate>Sun, 15 Nov 2026 20:00:00 +0000</pubDate>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://apps.apple.com/app/id6764490928"
+        sparkle:version="1.0.59"
+        sparkle:shortVersionString="1.0.59"
+        sparkle:os="ios"
+      />
+    </item>
+    <item>
       <title>Version 1.0.57</title>
       <description>
         <![CDATA[
