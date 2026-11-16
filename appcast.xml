@@ -5,6 +5,28 @@
     <description>BakkMe App Updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.60</title>
+      <description>
+        <![CDATA[
+          <h3>What's New in Version 1.0.60</h3>
+          <ul>
+            <li>📱 Phone sign-up is smoother: one code at a time, and codes fill in by themselves</li>
+            <li>✉️ SMS not arriving? Sign up with your email, Google or Apple in one tap, with nothing to retype</li>
+            <li>🤝 <strong>Tontines:</strong> only group admins can start a tontine, so groups don't get duplicates</li>
+            <li>🛠️ Fixes: posts are no longer published twice when an upload is retried, and the app no longer closes during uploads</li>
+          </ul>
+        ]]>
+      </description>
+      <pubDate>Mon, 16 Nov 2026 20:00:00 +0000</pubDate>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://apps.apple.com/app/id6764490928"
+        sparkle:version="1.0.60"
+        sparkle:shortVersionString="1.0.60"
+        sparkle:os="ios"
+      />
+    </item>
+    <item>
       <title>Version 1.0.59</title>
       <description>
         <![CDATA[
