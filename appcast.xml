@@ -5,6 +5,31 @@
     <description>BakkMe App Updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.61</title>
+      <description>
+        <![CDATA[
+          <h3>What's New in Version 1.0.61</h3>
+          <ul>
+            <li>💬 Reply as your Page on your Page's posts, Sparks and Stories, with an "Author" badge</li>
+            <li>✏️ Edit your comments, and see replies right away</li>
+            <li>🙏 New reactions: Prayer and Angry</li>
+            <li>✔️ Verified badges now show on posts, Sparks, Stories and Home</li>
+            <li>🔄 Tap Home or the BakkMe logo to refresh and see what's new</li>
+            <li>👥 Choose who can add you to a group</li>
+            <li>🛠️ Faster on slow connections, and many fixes</li>
+          </ul>
+        ]]>
+      </description>
+      <pubDate>Thu, 19 Nov 2026 12:00:00 +0000</pubDate>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://apps.apple.com/app/id6764490928"
+        sparkle:version="1.0.61"
+        sparkle:shortVersionString="1.0.61"
+        sparkle:os="ios"
+      />
+    </item>
+    <item>
       <title>Version 1.0.60</title>
       <description>
         <![CDATA[
