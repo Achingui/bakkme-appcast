@@ -5,6 +5,32 @@
     <description>BakkMe App Updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.62</title>
+      <description>
+        <![CDATA[
+          <h3>What's New in Version 1.0.62</h3>
+          <ul>
+            <li>🎬 Add text to your videos in Sparks, posts and Stories, with a background that wraps around your words</li>
+            <li>✂️ Crop and rotate now change the saved video</li>
+            <li>🖼️ Text on photos: the background now hugs each line</li>
+            <li>❤️ Tap the like count to see who liked, without unliking</li>
+            <li>📄 Find the Pages you follow in your Following list</li>
+            <li>👥 Decline a group invitation right from Home</li>
+            <li>⚖️ If content is removed, see why and appeal</li>
+            <li>🛠️ Fewer crashes and many fixes</li>
+          </ul>
+        ]]>
+      </description>
+      <pubDate>Sun, 22 Nov 2026 12:00:00 +0000</pubDate>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://apps.apple.com/app/id6764490928"
+        sparkle:version="1.0.62"
+        sparkle:shortVersionString="1.0.62"
+        sparkle:os="ios"
+      />
+    </item>
+    <item>
       <title>Version 1.0.61</title>
       <description>
         <![CDATA[
