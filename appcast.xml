@@ -5,6 +5,32 @@
     <description>BakkMe App Updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.63</title>
+      <description>
+        <![CDATA[
+          <h3>What's New in Version 1.0.63</h3>
+          <ul>
+            <li>📺 Missed a live from someone you follow? Watch it from Home</li>
+            <li>⏰ See upcoming lives and tap Remind me to get a heads-up before they start</li>
+            <li>🗓️ Schedule your own lives and see how many people will be reminded</li>
+            <li>😍 Reactions are now real emoji, and bigger in chat</li>
+            <li>⚡ Faster start and fewer freezes on smaller phones</li>
+            <li>🔇 No more audio carrying over between Stories and Sparks</li>
+            <li>🎤 Voice notes always show their length</li>
+            <li>🛠️ Many fixes</li>
+          </ul>
+        ]]>
+      </description>
+      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://apps.apple.com/app/id6764490928"
+        sparkle:version="1.0.63"
+        sparkle:shortVersionString="1.0.63"
+        sparkle:os="ios"
+      />
+    </item>
+    <item>
       <title>Version 1.0.62</title>
       <description>
         <![CDATA[
