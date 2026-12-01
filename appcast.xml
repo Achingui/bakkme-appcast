@@ -5,6 +5,32 @@
     <description>BakkMe App Updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.66</title>
+      <description>
+        <![CDATA[
+          <h3>What's New in Version 1.0.66</h3>
+          <ul>
+            <li>🎬 Sharper videos that upload faster and use less data</li>
+            <li>💬 Use your chats on a second phone: approve it from the phone you already have</li>
+            <li>📲 Reinstall on the same phone and your chats come back on their own</li>
+            <li>🔐 See and remove your trusted phones in Settings</li>
+            <li>📝 A post, Spark or Story that fails to upload is kept in your Drafts</li>
+            <li>👀 Tap a chat reaction to see who reacted</li>
+            <li>🔗 Cleaner shares: just the preview card and one link</li>
+            <li>🛠️ Many fixes</li>
+          </ul>
+        ]]>
+      </description>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://apps.apple.com/app/id6764490928"
+        sparkle:version="1.0.66"
+        sparkle:shortVersionString="1.0.66"
+        sparkle:os="ios"
+      />
+    </item>
+    <item>
       <title>Version 1.0.65</title>
       <description>
         <![CDATA[
