@@ -5,6 +5,32 @@
     <description>BakkMe App Updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.67</title>
+      <description>
+        <![CDATA[
+          <h3>What's New in Version 1.0.67</h3>
+          <ul>
+            <li>🚀 New: boost your posts and Sparks with BakkMe Ads to reach more people</li>
+            <li>🎯 Pick your interests for a feed made for you</li>
+            <li>🎵 Credit the song and the original creator of what you share</li>
+            <li>📜 Smoother feed: no more endless loading, long texts fit, link previews show</li>
+            <li>⚡ Sparks open on the first tap</li>
+            <li>#️⃣ Hashtags written together (#news#music) are each clickable</li>
+            <li>🎥 Clearer live video when a camera turns off</li>
+            <li>🛠️ Many fixes</li>
+          </ul>
+        ]]>
+      </description>
+      <pubDate>Sat, 05 Dec 2026 23:45:00 +0000</pubDate>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://apps.apple.com/app/id6764490928"
+        sparkle:version="1.0.67"
+        sparkle:shortVersionString="1.0.67"
+        sparkle:os="ios"
+      />
+    </item>
+    <item>
       <title>Version 1.0.66</title>
       <description>
         <![CDATA[
