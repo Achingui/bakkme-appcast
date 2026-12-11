@@ -5,6 +5,29 @@
     <description>BakkMe App Updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.68</title>
+      <description>
+        <![CDATA[
+          <h3>What's New in Version 1.0.68</h3>
+          <ul>
+            <li>📤 Sharing made simple: a cleaner share sheet for your posts and Sparks</li>
+            <li>🔗 Invite links open the exact post — even on a brand-new install</li>
+            <li>🚀 Boost: previews show the whole image, with easier navigation</li>
+            <li>✅ A smoother "Get started" checklist and better video sizing in the feed</li>
+            <li>🛠️ Many fixes and polish</li>
+          </ul>
+        ]]>
+      </description>
+      <pubDate>Fri, 11 Dec 2026 17:05:36 +0000</pubDate>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://apps.apple.com/app/id6764490928"
+        sparkle:version="1.0.68"
+        sparkle:shortVersionString="1.0.68"
+        sparkle:os="ios"
+      />
+    </item>
+    <item>
       <title>Version 1.0.67</title>
       <description>
         <![CDATA[
