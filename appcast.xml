@@ -5,6 +5,28 @@
     <description>BakkMe App Updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.69</title>
+      <description>
+        <![CDATA[
+          <h3>What's New in Version 1.0.69</h3>
+          <ul>
+            <li>📥 New: your Page inbox — see and reply to everyone who messages your page, all in one place</li>
+            <li>✅ Get your page verified right from the app: open your page's menu and tap "Get verified"</li>
+            <li>👤 Tap an advertiser's name or photo in an ad to open their profile or page</li>
+            <li>🛠️ Many fixes and polish</li>
+          </ul>
+        ]]>
+      </description>
+      <pubDate>Mon, 14 Dec 2026 14:51:05 +0000</pubDate>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://apps.apple.com/app/id6764490928"
+        sparkle:version="1.0.69"
+        sparkle:shortVersionString="1.0.69"
+        sparkle:os="ios"
+      />
+    </item>
+    <item>
       <title>Version 1.0.68</title>
       <description>
         <![CDATA[
