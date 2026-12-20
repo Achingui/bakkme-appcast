@@ -5,6 +5,29 @@
     <description>BakkMe App Updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.70</title>
+      <description>
+        <![CDATA[
+          <h3>What's New in Version 1.0.70</h3>
+          <ul>
+            <li>🎁 New: live gifts — send coins and animated gifts to support your favourite creators during their lives</li>
+            <li>🔒 Lives on your lock screen: see who's live and join in one tap</li>
+            <li>👥 Go live for selected people only, invite friends and groups, and bring guests on stage</li>
+            <li>🎙️ Your voice always reaches your viewers</li>
+            <li>✨ Choose what you love to see, festive greetings, and many fixes</li>
+          </ul>
+        ]]>
+      </description>
+      <pubDate>Sun, 20 Dec 2026 02:48:53 +0000</pubDate>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://apps.apple.com/app/id6764490928"
+        sparkle:version="1.0.70"
+        sparkle:shortVersionString="1.0.70"
+        sparkle:os="ios"
+      />
+    </item>
+    <item>
       <title>Version 1.0.69</title>
       <description>
         <![CDATA[
