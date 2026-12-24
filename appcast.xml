@@ -5,6 +5,29 @@
     <description>BakkMe App Updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.71</title>
+      <description>
+        <![CDATA[
+          <h3>What's New in Version 1.0.71</h3>
+          <ul>
+            <li>🎁 Live recordings play the gifts sent, show their views and seek smoothly</li>
+            <li>✅ See the host's badge and who a live is for, and get told when a live you missed is ready</li>
+            <li>📺 Ads in Sparks fill the screen, and Stories follow the video's length</li>
+            <li>🌍 Posts translate into your language more reliably, and videos look brighter</li>
+            <li>✨ Codes check themselves once typed, your coin balance is on Your money, and many fixes</li>
+          </ul>
+        ]]>
+      </description>
+      <pubDate>Thu, 24 Dec 2026 15:17:02 +0000</pubDate>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://apps.apple.com/app/id6764490928"
+        sparkle:version="1.0.71"
+        sparkle:shortVersionString="1.0.71"
+        sparkle:os="ios"
+      />
+    </item>
+    <item>
       <title>Version 1.0.70</title>
       <description>
         <![CDATA[
