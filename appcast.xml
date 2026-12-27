@@ -5,6 +5,28 @@
     <description>BakkMe App Updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.72</title>
+      <description>
+        <![CDATA[
+          <h3>What's New in Version 1.0.72</h3>
+          <ul>
+            <li>🖼️ Show pictures and videos beside your camera in a live, and save your recorded live to your phone</li>
+            <li>🎙️ Stage guests choose whether their camera is on; reply to live comments and watch coins and donations add up</li>
+            <li>✨ Put up to 2 pictures or videos over a Spark or video post, with vivid HDR video on phones that support it</li>
+            <li>📺 Replays stay about 7 days and resume where you were after an ad</li>
+            <li>🛠️ BakkMe logo on Messages, clearer tontine seats, charity verification status and many fixes</li>
+          </ul>
+        ]]>
+      </description>
+      <pubDate>Sun, 27 Dec 2026 19:49:39 +0000</pubDate>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://apps.apple.com/app/id6764490928"
+        sparkle:version="1.0.72"
+        sparkle:shortVersionString="1.0.72"
+        sparkle:os="ios" />
+    </item>
+    <item>
       <title>Version 1.0.71</title>
       <description>
         <![CDATA[
