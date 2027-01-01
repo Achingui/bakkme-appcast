@@ -5,6 +5,29 @@
     <description>BakkMe App Updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.73</title>
+      <description>
+        <![CDATA[
+          <h3>What's New in Version 1.0.73</h3>
+          <ul>
+            <li>🪟 Split the screen in a live or a Spark, or place your pictures anywhere</li>
+            <li>🎬 React: record a Spark next to another video</li>
+            <li>📱 Add a BakkMe widget to your home screen</li>
+            <li>🔳 Invite friends or share a fundraiser with a QR code</li>
+            <li>👀 See who viewed your status, and enjoy faster chats</li>
+            <li>🛠️ Add a Spark description only if you want one, plus many fixes</li>
+          </ul>
+        ]]>
+      </description>
+      <pubDate>Fri, 01 Jan 2027 07:11:21 +0000</pubDate>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://apps.apple.com/app/id6764490928"
+        sparkle:version="1.0.73"
+        sparkle:shortVersionString="1.0.73"
+        sparkle:os="ios" />
+    </item>
+    <item>
       <title>Version 1.0.72</title>
       <description>
         <![CDATA[
